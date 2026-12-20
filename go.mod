@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/DerKnerd/gorp/v4 v4.0.0
-	github.com/gabriel-vasile/mimetype v1.4.16
+	github.com/gabriel-vasile/mimetype v1.4.17
 	github.com/google/uuid v1.6.0
 	github.com/gorilla/mux v1.8.1
 	github.com/iancoleman/orderedmap v0.3.0
